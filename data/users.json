@@ -1,0 +1,44 @@
+[
+  {
+    "id": "usr_demo101",
+    "name": "Sarah Jenkins",
+    "email": "sarah.jenkins@example.com",
+    "password": "password123",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=250&q=80",
+    "childName": "Leo Jenkins",
+    "childGrade": "Grades 3-5",
+    "childAge": 10,
+    "interests": [
+      "Coding & Robotics",
+      "Science & STEM",
+      "Mathematics"
+    ],
+    "enrolledCourseIds": [
+      "crs_001",
+      "crs_003"
+    ],
+    "savedCourseIds": [
+      "crs_002",
+      "crs_004",
+      "crs_007"
+    ],
+    "createdAt": "2026-01-15T08:30:00Z"
+  },
+  {
+    "id": "usr_1787042406984",
+    "name": "Vinay Kumar Sinha",
+    "email": "ranianustha@gmail.com",
+    "password": "Rani@143",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=250&q=80",
+    "childName": "Anustha Rani",
+    "childGrade": "Grades 3-5",
+    "childAge": 9,
+    "interests": [
+      "Coding & Robotics",
+      "Mathematics"
+    ],
+    "enrolledCourseIds": [],
+    "savedCourseIds": [],
+    "createdAt": "2026-08-18T08:40:06.989Z"
+  }
+]

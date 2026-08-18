@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bk_1001",
+    "userId": "usr_demo101",
+    "courseId": "crs_001",
+    "enrolledAt": "2026-02-01T10:00:00Z",
+    "status": "Active",
+    "timeSlot": "Tues & Thurs, 4:30 PM EST",
+    "childName": "Leo Jenkins",
+    "courseTitle": "Fun with Python: Game Coding for Kids"
+  },
+  {
+    "id": "bk_1002",
+    "userId": "usr_demo101",
+    "courseId": "crs_003",
+    "enrolledAt": "2026-02-05T14:30:00Z",
+    "status": "Active",
+    "timeSlot": "Saturdays, 10:00 AM EST",
+    "childName": "Leo Jenkins",
+    "courseTitle": "Junior Science Explorers: Hands-on Experiments"
+  }
+]
